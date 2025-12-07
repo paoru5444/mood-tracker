@@ -1,0 +1,17 @@
+export const spacing = {
+  xs: "2px",
+  sm: "4px",
+  md: "6px",
+  lg: "8px",
+  xl: "10px",
+  ["4xl"]: "12px",
+  ["5xl"]: "16px",
+  ["6xl"]: "16px",
+  ["7xl"]: "20px",
+  ["8xl"]: "24px",
+  ["9xl"]: "32px",
+  ["10xl"]: "40px",
+  ["11xl"]: "48px",
+  ["12xl"]: "64px",
+  ["13xl"]: "80px",
+};
